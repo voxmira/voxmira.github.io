@@ -1,7 +1,7 @@
 // Die einzigen Angaben, die später eingetragen werden müssen. Leer = Platzhalter wird angezeigt.
 window.VOXMIRA = {
   // Store-ID aus dem Partner Center (beginnt mit 9, 12 Zeichen) – dann zeigt der Knopf auf den Store
-  storeId: '',
+  storeId: '9PC6760ZHCW2',
   // Support-E-Mail (zuerst Gmail, später eigene Adresse)
   supportEmail: 'support.voxmira.app@gmail.com',
 };
