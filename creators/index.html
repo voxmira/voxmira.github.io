@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Voxmira – the story</title>
+<meta property="og:title" content="Voxmira – I didn't want to pay a subscription. So I built my own.">
+<meta property="og:image" content="https://voxmira.github.io/img/werbebild-en.png">
+<link rel="icon" href="../logo.svg">
+<link rel="stylesheet" href="../style.css">
+<script src="../config.js"></script>
+<style>
+  .story { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  .hero { padding: 72px 0 40px; text-align: center; }
+  .kicker { color: var(--muted); font-size: 15px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; }
+  .hero h1 { font-size: clamp(34px, 6vw, 58px); line-height: 1.08; margin: 14px 0 18px; letter-spacing: -.02em; }
+  .hero p.lead { font-size: 20px; color: var(--muted); margin: 0 auto; max-width: 560px; }
+  .film { display: flex; justify-content: center; margin: 44px 0 8px; }
+  .film video { width: min(320px, 78vw); aspect-ratio: 9/16; border-radius: 26px; border: 1px solid var(--border);
+                box-shadow: 0 30px 80px rgba(99,102,241,.25); background: #000; }
+  section.block { padding: 56px 0; border-top: 1px solid var(--border); }
+  section.block h2 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 0 0 18px; letter-spacing: -.01em; }
+  section.block p { font-size: 18px; margin: 0 0 14px; }
+  .muted { color: var(--muted); }
+  .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 26px; }
+  .fact { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+  .fact b { display: block; font-size: 30px; line-height: 1.1; margin-bottom: 6px; }
+  .fact span { color: var(--muted); font-size: 15px; }
+  .fact b span { font-size: inherit; color: inherit; }
+  .shots { display: grid; gap: 16px; margin-top: 26px; }
+  .shots img { border-radius: 14px; border: 1px solid var(--border); }
+  .steps { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 12px; }
+  .steps li { display: flex; gap: 16px; align-items: baseline; font-size: 18px; }
+  .steps li i { font-style: normal; font-weight: 700; color: #c4b5fd; min-width: 26px; }
+  .ask { background: linear-gradient(135deg, rgba(99,102,241,.16), rgba(168,85,247,.14)); border: 1px solid rgba(168,85,247,.3);
+         border-radius: 24px; padding: 34px 28px; }
+  .ask h2 { margin-top: 0; }
+  .ask .gift { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--border); }
+  .sign { margin-top: 22px; font-weight: 600; }
+  .bar { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+  footer.end { padding: 40px 0 60px; color: var(--muted); font-size: 14px; text-align: center; }
+  footer.end a { color: var(--muted); }
+  @media (max-width: 520px) { .facts { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="story bar">
+    <a class="brand" href="../"><img src="../logo.svg" alt="">Voxmira</a>
+    <div class="langs"><button data-l="en" onclick="setLang('en')">EN</button><button data-l="de" onclick="setLang('de')">DE</button></div>
+  </div>
+</header>
+
+<main class="story">
+  <section class="hero">
+    <div class="kicker" lang="en">The story behind Voxmira</div>
+    <div class="kicker" lang="de">Die Geschichte hinter Voxmira</div>
+    <h1 lang="en">I just wanted to write faster.<br><span class="grad">Not for 15&nbsp;€ a month.</span></h1>
+    <h1 lang="de">Ich wollte einfach schneller schreiben.<br><span class="grad">Aber nicht für 15&nbsp;€ im Monat.</span></h1>
+    <p class="lead" lang="en">So I built my own app. This is its story.</p>
+    <p class="lead" lang="de">Also habe ich meine eigene App gebaut. Das ist ihre Geschichte.</p>
+    <div class="film"><video src="film.mp4#t=4" controls playsinline preload="auto"></video></div>
+  </section>
+
+  <section class="block">
+    <h2 lang="en">How it started</h2>
+    <h2 lang="de">Wie es anfing</h2>
+    <p lang="en">I write a lot every day: messages, emails, notes, questions to AI. At some point I noticed how much of my day I spend typing. Talking is three times faster. So I went looking for an app that turns my voice straight into text.</p>
+    <p lang="de">Ich schreibe jeden Tag viel: Nachrichten, Mails, Notizen, Fragen an die KI. Irgendwann habe ich gemerkt, wie viel Zeit ich mit Tippen verbringe. Sprechen ist dreimal schneller. Also habe ich nach einer App gesucht, die meine Stimme direkt in Text verwandelt.</p>
+    <p lang="en">What I found were mostly subscriptions. Around 15&nbsp;€ a month, 180&nbsp;€ a year. And most of the time my voice would be sent over the internet. I didn't want that.</p>
+    <p lang="de">Gefunden habe ich vor allem Abos. Rund 15&nbsp;€ im Monat, 180&nbsp;€ im Jahr. Und meistens wäre meine Stimme dafür über das Internet gegangen. Das wollte ich nicht.</p>
+    <p lang="en">So I started building my own. For three weeks I tested, threw things away and started over, until everything worked the way I want it myself: fast, simple, and without a single word ever leaving my PC.</p>
+    <p lang="de">Also habe ich angefangen, meine eigene zu bauen. Drei Wochen lang habe ich getestet, verworfen und neu gemacht, bis alles so lief, wie ich es mir selbst wünsche: schnell, einfach und ohne dass auch nur ein Wort meinen PC verlässt.</p>
+    <p lang="en">The result is called Voxmira. Today it's in the Microsoft Store, and I use it myself every single day.</p>
+    <p lang="de">Das Ergebnis heißt Voxmira. Heute ist sie im Microsoft Store, und ich benutze sie selbst jeden Tag.</p>
+  </section>
+
+  <section class="block">
+    <h2 lang="en">What it does</h2>
+    <h2 lang="de">Was es macht</h2>
+    <ul class="steps">
+      <li><i>1</i><span lang="en">Hold one key.</span><span lang="de">Eine Taste halten.</span></li>
+      <li><i>2</i><span lang="en">Speak, in English or German.</span><span lang="de">Sprechen, auf Deutsch oder Englisch.</span></li>
+      <li><i>3</i><span lang="en">Let go. Your text is there, in any app: chat, email, Word, AI assistants.</span><span lang="de">Loslassen. Der Text steht da, in jeder App: Chat, Mail, Word, KI-Assistenten.</span></li>
+    </ul>
+    <div class="shots">
+      <img lang="en" src="b1-en.png" alt="Speak – Voxmira types it"><img lang="de" src="b1-de.png" alt="Sprich – Voxmira schreibt">
+      <img lang="en" src="b2-en.png" alt="… and send it"><img lang="de" src="b2-de.png" alt="… und absenden">
+      <img lang="en" src="b3-en.png" alt="100 % offline"><img lang="de" src="b3-de.png" alt="100 % offline">
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 lang="en">The short version</h2>
+    <h2 lang="de">Kurz gesagt</h2>
+    <div class="facts">
+      <div class="fact"><b>150</b><span lang="en">words per minute speaking, instead of about 40 typing</span><span lang="de">Wörter pro Minute beim Sprechen, statt etwa 40 beim Tippen</span></div>
+      <div class="fact"><b><span lang="en">100%</span><span lang="de">100&nbsp;%</span></b><span lang="en">offline. Your voice never leaves your PC.</span><span lang="de">offline. Deine Stimme verlässt nie deinen PC.</span></div>
+      <div class="fact"><b>1×</b><span lang="en">buy once, keep it. 7 days free to try.</span><span lang="de">einmal kaufen, für immer behalten. 7 Tage kostenlos testen.</span></div>
+      <div class="fact"><b>EN · DE</b><span lang="en">Speak German, get English with one extra key. More languages are coming.</span><span lang="de">Deutsch sprechen, Englisch bekommen, mit einer Zusatztaste. Weitere Sprachen kommen.</span></div>
+    </div>
+    <p class="muted" style="margin-top:22px" lang="en">Available for Windows. (Just between us: a Mac version is planned. Please don't mention it publicly yet.)</p>
+    <p class="muted" style="margin-top:22px" lang="de">Erhältlich für Windows. (Unter uns: Eine Mac-Version ist geplant. Bitte noch nicht öffentlich erwähnen.)</p>
+  </section>
+
+  <section class="block">
+    <div class="ask">
+      <h2 lang="en">Why I'm writing to you</h2>
+      <h2 lang="de">Warum ich dir schreibe</h2>
+      <p lang="en">I'm not asking for a video. I'd just love for you to try it. Your free code is in my email.</p>
+      <p lang="de">Ich frage nicht nach einem Video. Ich würde mich einfach freuen, wenn du es ausprobierst. Deinen Gratis-Code findest du in meiner Mail.</p>
+      <p lang="en">Then tell me honestly what you think. What's good? What annoys you? What's missing? Every bit of criticism helps me make it better. Just reply to my email, privately.</p>
+      <p lang="de">Und dann sag mir ehrlich, was du davon hältst. Was ist gut? Was nervt? Was fehlt dir? Jede Kritik hilft mir, sie besser zu machen. Antworte einfach privat auf meine Mail.</p>
+      <div class="gift">
+        <p lang="en"><b>If you like it</b> and want to show it to your community, I'll send you <b>5 more codes</b> to give away.</p>
+        <p lang="de"><b>Wenn es dir gefällt</b> und du es deiner Community zeigen willst, schicke ich dir <b>5 weitere Codes</b> zum Verlosen.</p>
+      </div>
+      <p class="sign" lang="en">Thank you. – RS Softworks</p>
+      <p class="sign" lang="de">Danke dir. – RS Softworks</p>
+    </div>
+  </section>
+</main>
+
+<footer class="end">
+  <a data-store href="#"><span data-store-label></span></a> ·
+  <a href="mailto:rssoftworks@outlook.com">rssoftworks@outlook.com</a> ·
+  <a href="../impressum.html" lang="en">Imprint</a><a href="../impressum.html" lang="de">Impressum</a> ·
+  <a href="../datenschutz.html" lang="en">Privacy</a><a href="../datenschutz.html" lang="de">Datenschutz</a>
+</footer>
+</body>
+</html>
